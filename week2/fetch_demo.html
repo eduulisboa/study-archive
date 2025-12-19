@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API Demo</title>
+    <style>
+        body { font-family: sans-serif; padding: 2rem; background: #f0f2f5; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; }
+        button { display: block; width: 100%; padding: 10px; background: #3498db; color: white; border: none; border-radius: 5px; font-size: 1.1rem; cursor: pointer; margin-bottom: 20px; }
+        button:hover { background: #2980b9; }
+        #user-list { list-style: none; padding: 0; }
+        .user-card { background: #f9f9f9; padding: 15px; border-bottom: 1px solid #ddd; display: flex; align-items: center; gap: 10px; }
+        .user-card:last-child { border-bottom: none; }
+        .avatar { width: 40px; height: 40px; background: #ddd; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #555; }
+        .info h3 { margin: 0; font-size: 1rem; color: #333; }
+        .info p { margin: 0; font-size: 0.85rem; color: #666; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>👥 User Directory</h1>
+        <p style="text-align: center; color: #666;">Learning to fetch data from an API</p>
+        
+        <button id="load-btn">Load Users</button>
+
+        <ul id="user-list">
+            <!-- Data will appear here -->
+        </ul>
+    </div>
+
+    <script src="fetch_script.js"></script>
+
+</body>
+</html>

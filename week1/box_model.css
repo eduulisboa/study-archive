@@ -1,0 +1,131 @@
+/* MODERN RESET */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* TYPOGRAPHY */
+h1, h2, h3 {
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* SHARED CARD STYLES FOR SEMANTICS */
+.semantic-region {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Soft shadow */
+    border: 1px solid rgba(0,0,0,0.05); /* Very subtle border */
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.semantic-region:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* SEMANTIC TAG LABELS */
+.semantic-region::before {
+    content: "<" attr(class) ">"; /* Still hiding via display:none but available if we want */
+    display: none; 
+}
+
+/* Specific styling to hint at structure without ugly borders */
+header { border-top: 4px solid #3498db; }
+nav    { border-left: 4px solid #e67e22; background: #fffcf5; }
+main   { border-top: 4px solid #2ecc71; }
+article{ border-left: 4px solid #9b59b6; background: #fdfaff; }
+aside  { border-top: 4px solid #f1c40f; height: fit-content; }
+footer { border-top: 4px solid #34495e; background: #2c3e50; color: #ecf0f1; }
+
+footer h2, footer p { color: #ecf0f1; }
+
+/* LINKS */
+a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+a:hover { text-decoration: underline; }
+
+/* LAYOUT CONTAINER */
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1fr; /* 3 parts main, 1 part aside */
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .container { grid-template-columns: 1fr; }
+    body { padding: 20px; }
+}
+
+/* BOX MODEL DEMO COMPONENT */
+.box-model-demo {
+    width: 100%;
+    max-width: 350px;
+    margin: 30px auto;
+    font-family: monospace;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    
+    /* Visualizing the Model */
+    background-color: #fab1a0; /* Margin Color */
+    padding: 20px; /* Represents MARGIN in this visualization */
+    border-radius: 12px;
+    position: relative;
+}
+
+.box-model-demo::after {
+    content: "Margin (Outer Space)";
+    display: block;
+    font-size: 0.75rem;
+    color: #d63031;
+    margin-bottom: 5px;
+}
+
+.box-model-demo .border {
+    background-color: #ffeaa7; /* Border Color */
+    padding: 20px; /* Represents BORDER width visually */
+    border-radius: 8px;
+    color: #d35400;
+}
+
+.box-model-demo .padding {
+    background-color: #81ecec; /* Padding Color */
+    padding: 20px; /* Represents PADDING visually */
+    border-radius: 4px;
+    color: #008c9e;
+}
+
+.box-model-demo .content {
+    background-color: #74b9ff; /* Content Color */
+    padding: 20px;
+    color: #fff;
+    border-radius: 4px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input & Events Demo</title>
+    <style>
+        body { font-family: sans-serif; padding: 2rem; background: #222; color: #eee; text-align: center; }
+        .container { 
+            max-width: 500px; 
+            margin: 0 auto; 
+            background: #333; 
+            padding: 2rem; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        input {
+            padding: 10px;
+            font-size: 1rem;
+            width: 70%;
+            border-radius: 4px;
+            border: none;
+            margin-bottom: 1rem;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        button:hover { background: #ff5252; }
+        #output-message {
+            margin-top: 1.5rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #4ecdc4;
+            min-height: 1.5rem; /* prevent layout shift */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Greeting App 👋</h1>
+        <p>Type your name below and click the button!</p>
+
+        <!-- INPUT FIELD -->
+        <input type="text" id="name-input" placeholder="Enter your name...">
+        <br>
+        
+        <!-- BUTTON -->
+        <button id="greet-btn">Say Hello</button>
+
+        <!-- OUTPUT DISPLAY -->
+        <div id="output-message"></div>
+    </div>
+
+    <!-- LINK TO YOUR SCRIPT -->
+    <script src="input_script.js"></script>
+
+</body>
+</html>

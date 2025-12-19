@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Semantics & Box Model Refresh</title>
+    <link rel="stylesheet" href="box_model.css">
+</head>
+<body>
+
+    <!-- SEMANTICS: Usage of meaningful tags instead of generic <div> -->
+    <header class="semantic-region">
+        <h1>&lt;header&gt;</h1>
+        <p>Contains intro content or nav links.</p>
+        <nav class="semantic-region">
+            <h2>&lt;nav&gt;</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main class="semantic-region">
+            <h2>&lt;main&gt;</h2>
+            <p>The dominant content of the <b>&lt;body&gt;</b>.</p>
+
+            <article class="semantic-region">
+                <h3>&lt;article&gt;</h3>
+                <p>Independent, self-contained content (like a blog post).</p>
+                
+                <!-- BOX MODEL DEMO -->
+                <div class="box-model-demo">
+                    <div class="content">Content</div>
+                    <div class="padding">Padding</div>
+                    <div class="border">Border</div>
+                    <div class="margin">Margin</div>
+                </div>
+                <p><i>Inspect the box above in DevTools!</i></p>
+            </article>
+
+            <section class="semantic-region">
+                <h3>&lt;section&gt;</h3>
+                <p>Thematic grouping of content.</p>
+            </section>
+        </main>
+
+        <aside class="semantic-region">
+            <h2>&lt;aside&gt;</h2>
+            <p>Content indirectly related to the main content (sidebar).</p>
+        </aside>
+    </div>
+
+    <footer class="semantic-region">
+        <h2>&lt;footer&gt;</h2>
+        <p>Copyright info, sitemap, contact info.</p>
+    </footer>
+
+</body>
+</html>
